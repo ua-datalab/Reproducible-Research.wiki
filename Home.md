@@ -1,4 +1,4 @@
-# Welcome to the Project-Management wiki!
+# Welcome to the Reproducible Research wiki!
 
 <img src="https://the-turing-way.netlify.app/_images/reproducibility.jpg" width=840>
 
