@@ -1,6 +1,6 @@
 # Welcome to the Reproducible Research wiki!
 
-<img src="https://the-turing-way.netlify.app/_images/reproducibility.jpg" width=840>
+<img src="https://the-turing-way.netlify.app/_images/reproducibility.jpg" width=640>
 
 (Image credit: [The Turing Way: handbook to reproducible, ethical and collaborative data science](https://the-turing-way.netlify.app/index.html).)
 
@@ -21,13 +21,13 @@ Many [publishing sources](https://www.nature.com/articles/533452a) have mentione
 
 ***
 
-<img src="https://the-turing-way.netlify.app/_images/reproducible-matrix.jpg" width=840>
+<img src="https://the-turing-way.netlify.app/_images/reproducible-matrix.jpg" width=480>
 
 (Image credit: [The Turing Way: handbook to reproducible, ethical and collaborative data science](https://the-turing-way.netlify.app/index.html).)
 
 Here are the definitions of the different aspects of reproducible research outlined in the matrix:
 
-**Reproducible:** If you perform the same steps on the same data and get the same result every time, it's reproducible.
+* [**Reproducible:**](https://en.wikipedia.org/wiki/Reproducibility) If you perform the same steps on the same data and get the same result every time, it's reproducible.
 
 **Replicable:** If you perform the same analysis on different data and get similar results, it's replicable.
 
@@ -35,12 +35,21 @@ Here are the definitions of the different aspects of reproducible research outli
 
 **Generalizable:** If you can get replicable and robust findings, you can make generalized results. However, just running an analysis with different software or data doesn't make it generalized. More work is needed to see how well the results apply to all parts of the research question. Being able to generalize means the results aren't tied to a specific dataset or version of the analysis process.
 
+***
+
+## The Carpentries Lessons on Reproducibility
+
+There are two lessons focused on Reproducibility using R in the Carpentries. 
+
+- [R for Reproducible Scientific Analysis](https://swcarpentry.github.io/r-novice-gapminder/). Software Carpentry. 
+- [Reproducible Research Introduction](https://datacarpentry.org/rr-intro/). Data Carpentry. 
 
 ***
+
 ## References
 
 - [The Turing Way handbook to reproducible, ethical and collaborative data science.](https://the-turing-way.netlify.app/index.html)
-
+- [Reproducibility and Replicability in Science](https://nap.nationalacademies.org/catalog/25303/reproducibility-and-replicability-in-science). National Academies Press. 
 
 ***
 
