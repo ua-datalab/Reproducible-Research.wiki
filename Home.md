@@ -29,11 +29,11 @@ Here are the definitions of the different aspects of reproducible research outli
 
 * [**Reproducible:**](https://en.wikipedia.org/wiki/Reproducibility) If you perform the same steps on the same data and get the same result every time, it's reproducible.
 
-**Replicable:** If you perform the same analysis on different data and get similar results, it's replicable.
+* **Replicable:** If you perform the same analysis on different data and get similar results, it's replicable.
 
-**Robust:** If you use different analysis methods on the same data to answer the same question (such as using two different programming languages) and get similar or identical results, it's robust. This means the results aren't tied to the specific programming language used.
+* **Robust:** If you use different analysis methods on the same data to answer the same question (such as using two different programming languages) and get similar or identical results, it's robust. This means the results aren't tied to the specific programming language used.
 
-**Generalizable:** If you can get replicable and robust findings, you can make generalized results. However, just running an analysis with different software or data doesn't make it generalized. More work is needed to see how well the results apply to all parts of the research question. Being able to generalize means the results aren't tied to a specific dataset or version of the analysis process.
+* **Generalizable:** If you can get replicable and robust findings, you can make generalized results. However, just running an analysis with different software or data doesn't make it generalized. More work is needed to see how well the results apply to all parts of the research question. Being able to generalize means the results aren't tied to a specific dataset or version of the analysis process.
 
 ***
 
@@ -60,18 +60,22 @@ Multiple ways to make research data accessible include publishing as supplementa
 
 The University of Arizona [Research Data Repository (ReDATA)](https://arizona.figshare.com/) is the institution's official repository for publicly archiving and sharing research materials (e.g., data, code, images, videos, etc.) created by the University of Arizona researchers.
 
-***
-
-## The Carpentries Lessons on Reproducibility
-
-There are two lessons focused on Reproducibility using R in the Carpentries. 
-
-- [R for Reproducible Scientific Analysis](https://swcarpentry.github.io/r-novice-gapminder/). Software Carpentry. 
-- [Reproducible Research Introduction](https://datacarpentry.org/rr-intro/). Data Carpentry. 
 
 ***
 
-## Building a Data Science Project Structure
+## Building a Data Science Project
+
+<img src="https://carpentries-incubator.github.io/managing-computational-projects/fig/research-cycle.jpg" width=840>
+
+A research project starts with a research idea. Then, we communicate with other researchers in our team. Then come the following steps:
+
+* planning and designing the research work
+* describing the research protocols
+* deciding how data will be collected
+* selecting methods and practices for processing and wrangling data
+* conducting our studies and analysis
+* publishing all the research objects so everybody can access it
+* archiving it to ensure that our research is reusable, meaning, that someone else can go through this whole process of reproducing or building upon our work.
 
 You can find different sources of directory structure for starting and organizing a data science project. One of the most popular data organization structures is available from the [Cookiecutter Data Science](https://drivendata.github.io/cookiecutter-data-science/) repo, represented by the following simplified diagram.
 
@@ -102,7 +106,18 @@ You can find different sources of directory structure for starting and organizin
     └── test_train_model.py         # test functions for train_model.py
 ```
 
-(If desired, when creating a new project you can clone/import this repository: [https://github.com/clizarraga-UAD7/data-science-template](https://github.com/clizarraga-UAD7/data-science-template))
+(If desired, when creating a new project you can clone/import this repository: [https://github.com/clizarraga-UAD7/data-science-template]
+(https://github.com/clizarraga-UAD7/data-science-template))
+
+***
+
+## The Carpentries Lessons on Reproducibility
+
+There are two lessons focused on Reproducibility using R in the Carpentries. 
+
+- [R for Reproducible Scientific Analysis](https://swcarpentry.github.io/r-novice-gapminder/). Software Carpentry. 
+- [Reproducible Research Introduction](https://datacarpentry.org/rr-intro/). Data Carpentry. 
+- [Managing Open and Reproducible Computational Projects](https://carpentries-incubator.github.io/managing-computational-projects/index.html)
 
 ***
 
