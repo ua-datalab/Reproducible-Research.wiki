@@ -130,7 +130,7 @@ There are two lessons focused on Reproducibility using R in the Carpentries.
 - [Open Science Training Handbook](https://open-science-training-handbook.github.io/Open-Science-Training-Handbook_EN/). [FOSTER Open Science](https://www.fosteropenscience.eu/).
 - [Reproducibility and Replicability in Science](https://nap.nationalacademies.org/catalog/25303/reproducibility-and-replicability-in-science). National Academies Press. 
 - [The Turing Way handbook to reproducible, ethical and collaborative data science.](https://the-turing-way.netlify.app/index.html)
-
+- [Open Science and Reproducible Research Learning Resources](https://github.com/ua-data7/LearningResources/wiki/Open-Science-&-Reproducible-Research)
 ***
 
 Created: 2024-05-11 (C. Lizarraga); Updated: 2024-05-11 (C. Lizarraga)
