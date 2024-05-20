@@ -1,4 +1,6 @@
 
+<img src="https://hbctraining.github.io/reproducibility-tools/img/rmarkdown_workflow.png" width=480>
+
 ## Practical tips for Reproducible Research
 
 ### Document everything.
@@ -46,10 +48,6 @@ You can use the command `help(package="package_name")`.
 ### Have a plan to organize, store, and make your files available. 
 
 
-## Document everything
-
-
-### Installed packages
 
 
 
@@ -59,6 +57,7 @@ You can use the command `help(package="package_name")`.
 
 ## References
 
+- [Making your Research Reproducible](https://hbctraining.github.io/reproducibility-tools/lessons/01-Rmarkdown_basics.html)
 - [R for Data Science (2e)](https://r4ds.hadley.nz/). Wickham, H., Çetinkaya-Rundel, M., & Grolemund, G. (2023).
 - [R for Reproducible Scientific Analysis](https://swcarpentry.github.io/r-novice-gapminder/index.html). Software Carpentry. 
 - [Reproducible Research Introduction](https://datacarpentry.org/rr-intro/). Data Carpentry. 
