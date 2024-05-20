@@ -106,8 +106,8 @@ You can find different sources of directory structure for starting and organizin
     └── test_train_model.py         # test functions for train_model.py
 ```
 
-(If desired, when creating a new project you can clone/import this repository: [https://github.com/clizarraga-UAD7/data-science-template]
-(https://github.com/clizarraga-UAD7/data-science-template))
+(If desired, when creating a new project you can clone/import this repository: 
+https://github.com/clizarraga-UAD7/data-science-template)
 
 ***
 
