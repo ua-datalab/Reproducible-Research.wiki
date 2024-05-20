@@ -1,8 +1,8 @@
-# Welcome to the Reproducible Research wiki!
+# Welcome to the Reproducible Research Wiki!
 
-<img src="https://the-turing-way.netlify.app/_images/reproducibility.jpg" width=640>
+<img src="https://the-turing-way.netlify.app/_images/reproducibility.jpg" width=840>
 
-(Image credit: [The Turing Way: handbook to reproducible, ethical and collaborative data science](https://the-turing-way.netlify.app/index.html).)
+(Image credit: [The Turing Way: a handbook to reproducible, ethical and collaborative data science](https://the-turing-way.netlify.app/index.html).)
 
 
 ## Reproducible Research
@@ -39,7 +39,7 @@ Here are the definitions of the different aspects of reproducible research outli
 
 ### FAIR Principles
 
-<img src="https://open-science-training-handbook.github.io/Open-Science-Training-Handbook_EN/Images/02%20Open%20Science%20Basics/02_open_research_data_material.png" width=480>
+<img src="https://open-science-training-handbook.github.io/Open-Science-Training-Handbook_EN/Images/02%20Open%20Science%20Basics/02_open_research_data_material.png" width=840>
 
 (Image credit: [Open Science Training Book](https://open-science-training-handbook.github.io/Open-Science-Training-Handbook_EN/)) 
 
@@ -54,6 +54,12 @@ Data publishing, like Open Access for research articles and books, is gaining at
 
 Multiple ways to make research data accessible include publishing as supplemental material, hosting on websites or repositories like [Dataverse](https://dataverse.org/), [Dryad](https://datadryad.org/stash), [figshare](https://figshare.com/), [Zenodo](https://zenodo.org/), and data papers in journals like Springer Nature's [Scientific Data](https://www.nature.com/sdata/) and CODATA's [Data Science Journal](https://codata.org/publications/data-science-journal/).
 
+<img src="https://foss.cyverse.org/assets/reproducibility-spectrum.png" width=840>
+
+(Image credit: [R.D. Peng (2011), Reproducible Research in Computational Science](https://www.science.org/doi/10.1126/science.1213847). Science) 
+
+The University of Arizona [Research Data Repository (ReDATA)](https://arizona.figshare.com/) is the institution's official repository for publicly archiving and sharing research materials (e.g., data, code, images, videos, etc.) created by the University of Arizona researchers.
+
 ***
 
 ## The Carpentries Lessons on Reproducibility
@@ -65,10 +71,46 @@ There are two lessons focused on Reproducibility using R in the Carpentries.
 
 ***
 
+## Building a Data Science Project Structure
+
+You can find different sources of directory structure for starting and organizing a data science project. One of the most popular data organization structures is available from the [Cookiecutter Data Science](https://drivendata.github.io/cookiecutter-data-science/) repo, represented by the following simplified diagram.
+
+```
+.
+├── data            
+│   ├── final                       # data after training the model
+│   ├── processed                   # data after processing
+│   ├── raw                         # raw data
+├── docs                            # documentation for your project
+├── .flake8                         # configuration for flake8 - a Python formatter tool
+├── .gitignore                      # ignore files that cannot commit to Git
+├── Makefile                        # store useful commands to set up the environment
+├── models                          # store models
+├── notebooks                       # store notebooks
+├── .pre-commit-config.yaml         # configurations for pre-commit
+├── pyproject.toml                  # dependencies for poetry
+├── README.md                       # describe your project
+├── src                             # store source code
+│   ├── __init__.py                 # make src a Python module
+│   ├── config.py                   # store configs 
+│   ├── process.py                  # process data before training model
+│   ├── run_notebook.py             # run notebook
+│   └── train_model.py              # train model
+└── tests                           # store tests
+    ├── __init__.py                 # make tests a Python module 
+    ├── test_process.py             # test functions for process.py
+    └── test_train_model.py         # test functions for train_model.py
+```
+
+(If desired, when creating a new project you can clone/import this repository: [https://github.com/clizarraga-UAD7/data-science-template](https://github.com/clizarraga-UAD7/data-science-template))
+
+***
+
 ## References
 
-- [The Turing Way handbook to reproducible, ethical and collaborative data science.](https://the-turing-way.netlify.app/index.html)
+- [Open Science Training Handook](https://open-science-training-handbook.github.io/Open-Science-Training-Handbook_EN/). [FOSTER Open Science](https://www.fosteropenscience.eu/).
 - [Reproducibility and Replicability in Science](https://nap.nationalacademies.org/catalog/25303/reproducibility-and-replicability-in-science). National Academies Press. 
+- [The Turing Way handbook to reproducible, ethical and collaborative data science.](https://the-turing-way.netlify.app/index.html)
 
 ***
 
