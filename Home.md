@@ -17,9 +17,11 @@ In some fields like health and psychology, researchers are starting to share the
 
 There are several ways to make reproducible research more common at research institutions. These include changing how research is assessed, offering training, building communities, providing resources, and checking the impact.
 
-Many [publishing sources](https://www.nature.com/articles/533452a) have mentioned about studies showing that a big portion of scientific research cannot be repeated. This causes other scholars and the public to lose faith in scientific findings.
+Many [publishing sources](https://www.nature.com/articles/533452a) have mentioned studies showing that a significant portion of scientific research cannot be repeated. This causes other scholars and the public to lose faith in scientific findings.
 
 ***
+
+<img src="https://the-turing-way.netlify.app/_images/reproducible-definition-grid.svg" width=840>
 
 <img src="https://the-turing-way.netlify.app/_images/reproducible-matrix.jpg" width=480>
 
@@ -43,10 +45,10 @@ Here are the definitions of the different aspects of reproducible research outli
 
 (Image credit: [Open Science Training Book](https://open-science-training-handbook.github.io/Open-Science-Training-Handbook_EN/)) 
 
-* Data are Findable - create and use metadata to support discovery.
-* Data are Accessible - make sure that mechanisms to access data are clear.
-* Data are Interoperable - structure data so that data can be integrated with other data, applications, and workflows.
-* Data are Reusable - apply appropriate licenses that enable reuse.
+* Data are **Findable** - create and use metadata to support discovery.
+* Data are **Accessible** - make sure that mechanisms to access data are clear.
+* Data are **Interoperable** - structure data so that data can be integrated with other data, applications, and workflows.
+* Data are **Reusable** - apply appropriate licenses that enable reuse.
 
 ### Data Publishing
 
@@ -109,21 +111,23 @@ You can find different sources of directory structure for starting and organizin
 (If desired, when creating a new project you can clone/import this repository: 
 https://github.com/clizarraga-UAD7/data-science-template)
 
-***
-
-## The Carpentries Lessons on Reproducibility
-
-There are two lessons focused on Reproducibility using R in the Carpentries. 
-
-- [R for Reproducible Scientific Analysis](https://swcarpentry.github.io/r-novice-gapminder/). Software Carpentry. 
-- [Reproducible Research Introduction](https://datacarpentry.org/rr-intro/). Data Carpentry. 
-- [Managing Open and Reproducible Computational Projects](https://carpentries-incubator.github.io/managing-computational-projects/index.html)
 
 ***
 
 ## References
 
-- [Open Science Training Handook](https://open-science-training-handbook.github.io/Open-Science-Training-Handbook_EN/). [FOSTER Open Science](https://www.fosteropenscience.eu/).
+
+### The Carpentries Lessons on Reproducibility
+
+There are two lessons focused on Reproducibility using R in the Carpentries. 
+
+- [R for Reproducible Scientific Analysis](https://swcarpentry.github.io/r-novice-gapminder/). Software Carpentry. 
+- [Reproducible Research Introduction](https://datacarpentry.org/rr-intro/). Data Carpentry. 
+- [Managing Open and Reproducible Computational Projects](https://carpentries-incubator.github.io/managing-computational-projects/index.html). Carpentries Incubator.
+
+### General 
+
+- [Open Science Training Handbook](https://open-science-training-handbook.github.io/Open-Science-Training-Handbook_EN/). [FOSTER Open Science](https://www.fosteropenscience.eu/).
 - [Reproducibility and Replicability in Science](https://nap.nationalacademies.org/catalog/25303/reproducibility-and-replicability-in-science). National Academies Press. 
 - [The Turing Way handbook to reproducible, ethical and collaborative data science.](https://the-turing-way.netlify.app/index.html)
 
