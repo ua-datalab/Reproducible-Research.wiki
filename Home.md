@@ -37,6 +37,25 @@ Here are the definitions of the different aspects of reproducible research outli
 
 ***
 
+### FAIR Principles
+
+<img src="https://open-science-training-handbook.github.io/Open-Science-Training-Handbook_EN/Images/02%20Open%20Science%20Basics/02_open_research_data_material.png" width=480>
+
+(Image credit: [Open Science Training Book](https://open-science-training-handbook.github.io/Open-Science-Training-Handbook_EN/)) 
+
+* Data are Findable - create and use metadata to support discovery.
+* Data are Accessible - make sure that mechanisms to access data are clear.
+* Data are Interoperable - structure data so that data can be integrated with other data, applications, and workflows.
+* Data are Reusable - apply appropriate licenses that enable reuse.
+
+### Data Publishing
+
+Data publishing, like Open Access for research articles and books, is gaining attention as funders expect research data to be findable, accessible, and open.
+
+Multiple ways to make research data accessible include publishing as supplemental material, hosting on websites or repositories like [Dataverse](https://dataverse.org/), [Dryad](https://datadryad.org/stash), [figshare](https://figshare.com/), [Zenodo](https://zenodo.org/), and data papers in journals like Springer Nature's [Scientific Data](https://www.nature.com/sdata/) and CODATA's [Data Science Journal](https://codata.org/publications/data-science-journal/).
+
+***
+
 ## The Carpentries Lessons on Reproducibility
 
 There are two lessons focused on Reproducibility using R in the Carpentries. 
