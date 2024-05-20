@@ -1,4 +1,57 @@
 
+## Practical tips for Reproducible Research
+
+### Document everything.
+
+The first thing to do is to record your R session info. The R command `sessionInfo()`,  prints a record of the computational environment and all packages installed.
+
+```
+# Print R session info
+sessionInfo()
+```
+
+
+**How to List Installed Packages with Versions in R**
+
+You can use the following script to print all installed packages and their versions.
+
+```
+packINFO <- as.data.frame(installed.packages())[,c("Package", "Version")]
+rownames(packINFO) <- NULL
+# See the first installed packages 
+head(packINFO)
+```
+
+To find the version of a specific package
+```
+packINFO[packINFO$Package == "package_name", ]
+```
+
+To check if a package is installed
+```
+system.file(package="package_name")
+``` 
+
+**What functions and datasets are in a package?**
+
+You can use the command `help(package="package_name")`.
+
+
+### Everything is a text file
+
+### All files should be human-readable
+
+### Explicitly tie your files together
+
+### Have a plan to organize, store, and make your files available. 
+
+
+## Document everything
+
+
+### Installed packages
+
+
 
 
 
