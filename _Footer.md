@@ -1,1 +1,1 @@
-University of Arizona, Data Science Institute, UArizona DataLab. 2024.
+[UArizona DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona, 2024.
