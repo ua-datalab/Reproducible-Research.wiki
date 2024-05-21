@@ -21,6 +21,16 @@ Many [publishing sources](https://www.nature.com/articles/533452a) have mentione
 
 ***
 
+### Some benefits of reproducible research
+
+* Increase the verifiability of your methods and results 
+* Reduce possible data loss and save time for future projects
+* Enable other researchers to build off of existing research
+* Get credit for sharing and documenting your data
+* Increase the visibility of your research
+
+***
+
 <img src="https://the-turing-way.netlify.app/_images/reproducible-definition-grid.svg" width=840>
 
 <img src="https://the-turing-way.netlify.app/_images/reproducible-matrix.jpg" width=480>
@@ -36,6 +46,11 @@ Here are the definitions of the different aspects of reproducible research outli
 * **Robust:** If you use different analysis methods on the same data to answer the same question (such as using two different programming languages) and get similar or identical results, it's robust. This means the results aren't tied to the specific programming language used.
 
 * **Generalizable:** If you can get replicable and robust findings, you can make generalized results. However, just running an analysis with different software or data doesn't make it generalized. More work is needed to see how well the results apply to all parts of the research question. Being able to generalize means the results aren't tied to a specific dataset or version of the analysis process.
+***
+
+<img src="https://foss.cyverse.org/assets/reproducibility-spectrum.png" width=840>
+
+(Image credit: [R.D. Peng (2011), Reproducible Research in Computational Science](https://www.science.org/doi/10.1126/science.1213847). Science) 
 
 ***
 
@@ -45,7 +60,7 @@ Here are the definitions of the different aspects of reproducible research outli
 
 (Image credit: [Open Science Training Book](https://open-science-training-handbook.github.io/Open-Science-Training-Handbook_EN/)) 
 
-These principles are essential for reproducibility
+These data principles are essential for reproducibility
 
 * Data are **Findable** - create and use [metadata](https://en.wikipedia.org/wiki/Metadata) to support discovery. Upload the data to an online [research data repository](https://en.wikipedia.org/wiki/Research_data_archiving) and obtain a [Digital Object Identifier (DOI)](https://en.wikipedia.org/wiki/Digital_object_identifier) persistent identifier. 
 * Data are **Accessible** - make sure that mechanisms to access the data are clear.
@@ -57,10 +72,6 @@ These principles are essential for reproducibility
 Data publishing, like Open Access for research articles and books, is gaining attention as funders expect research data to be findable, accessible, and open.
 
 Multiple ways to make research data accessible include publishing as supplemental material, hosting on websites or repositories like [Dataverse](https://dataverse.org/), [Dryad](https://datadryad.org/stash), [figshare](https://figshare.com/), [Zenodo](https://zenodo.org/), and data papers in journals like Springer Nature's [Scientific Data](https://www.nature.com/sdata/) and CODATA's [Data Science Journal](https://codata.org/publications/data-science-journal/).
-
-<img src="https://foss.cyverse.org/assets/reproducibility-spectrum.png" width=840>
-
-(Image credit: [R.D. Peng (2011), Reproducible Research in Computational Science](https://www.science.org/doi/10.1126/science.1213847). Science) 
 
 The University of Arizona [Research Data Repository (ReDATA)](https://arizona.figshare.com/) is the institution's official repository for publicly archiving and sharing research materials (e.g., data, code, images, videos, etc.) created by the University of Arizona researchers.
 
@@ -131,8 +142,7 @@ https://github.com/clizarraga-UAD7/data-science-template)
 
 ## References
 
-
-### The Carpentries Lessons on Reproducibility
+### Available Carpentries Lessons on Reproducibility
 
 There are two lessons focused on Reproducibility using R in the Carpentries. 
 
@@ -146,9 +156,10 @@ There are two lessons focused on Reproducibility using R in the Carpentries.
 - [Reproducibility and Replicability in Science](https://nap.nationalacademies.org/catalog/25303/reproducibility-and-replicability-in-science). National Academies Press. 
 - [The Turing Way handbook to reproducible, ethical and collaborative data science.](https://the-turing-way.netlify.app/index.html)
 - [Open Science and Reproducible Research Learning Resources](https://github.com/ua-data7/LearningResources/wiki/Open-Science-&-Reproducible-Research)
+
 ***
 
-Created: 2024-05-11 (C. Lizarraga); Updated: 2024-05-11 (C. Lizarraga)
+Created: 2024-05-11 (C. Lizárraga); Updated: 2024-05-20 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
