@@ -45,9 +45,11 @@ Here are the definitions of the different aspects of reproducible research outli
 
 (Image credit: [Open Science Training Book](https://open-science-training-handbook.github.io/Open-Science-Training-Handbook_EN/)) 
 
-* Data are **Findable** - create and use metadata to support discovery.
-* Data are **Accessible** - make sure that mechanisms to access data are clear.
-* Data are **Interoperable** - structure data so that data can be integrated with other data, applications, and workflows.
+These principles are essential for reproducibility
+
+* Data are **Findable** - create and use [metadata](https://en.wikipedia.org/wiki/Metadata) to support discovery. Upload the data to an online [research data repository](https://en.wikipedia.org/wiki/Research_data_archiving) and obtain a [Digital Object Identifier (DOI)](https://en.wikipedia.org/wiki/Digital_object_identifier) persistent identifier. 
+* Data are **Accessible** - make sure that mechanisms to access the data are clear.
+* Data are **Interoperable** - structure data with common formats and standards so that data can be integrated with other data, applications, and workflows.
 * Data are **Reusable** - apply appropriate licenses that enable reuse.
 
 ### Data Publishing
@@ -61,6 +63,19 @@ Multiple ways to make research data accessible include publishing as supplementa
 (Image credit: [R.D. Peng (2011), Reproducible Research in Computational Science](https://www.science.org/doi/10.1126/science.1213847). Science) 
 
 The University of Arizona [Research Data Repository (ReDATA)](https://arizona.figshare.com/) is the institution's official repository for publicly archiving and sharing research materials (e.g., data, code, images, videos, etc.) created by the University of Arizona researchers.
+
+### Tools for reproducibility
+
+* Version control and file management tools like [Git](https://en.wikipedia.org/wiki/Git), [GitHub](https://en.wikipedia.org/wiki/GitHub), and [GitLab](https://en.wikipedia.org/wiki/GitLab) help in organizing files, providing reference points, and facilitating collaboration. Platforms like [Open Science Framework](https://en.wikipedia.org/wiki/Center_for_Open_Science) support sharing work efficiently.
+* Utilizing [electronic lab notebooks](https://en.wikipedia.org/wiki/Electronic_lab_notebook) ensures digital backups of materials, especially in emergencies, while coding in [R](https://en.wikipedia.org/wiki/R_(programming_language)) and [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) with [open licenses](https://en.wikipedia.org/wiki/Software_license) aids in code reproducibility and accessibility.
+* Tools like software packages build automation[GNU Make](https://en.wikipedia.org/wiki/Make_(software)), document converter[Pandoc](https://en.wikipedia.org/wiki/Pandoc), and [Zip file formats](https://en.wikipedia.org/wiki/ZIP_(file_format)) assist in compiling, packaging, and reproducing research by controlling file generation, converting formats, and creating self-contained bundles for easy replication on different machines.
+* Reproducible document creation software that allows integration of code sections, scientific notations, and environments. Examples of these are: 
+   * the document preparation system [LaTEX](https://en.wikipedia.org/wiki/LaTeX) like [Overleaf](https://en.wikipedia.org/wiki/Overleaf); 
+   * [R Markdown](https://rmarkdown.rstudio.com/lesson-1.html) used in RStudio; 
+   * [Markdown](https://www.markdownguide.org/) used in Github; 
+   * [Jupyter Notebooks](https://jupyter.org/) IDE for Python, R, and Julia;  
+   * [Sphinx RST](https://sphinx-tutorial.readthedocs.io/step-1/) used in [ReadtheDocs](https://about.readthedocs.com/?ref=readthedocs.com)
+and others. 
 
 
 ***
