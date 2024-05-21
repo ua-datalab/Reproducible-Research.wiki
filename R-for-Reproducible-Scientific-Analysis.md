@@ -198,6 +198,8 @@ Quarto can be used with RStudio/Posit to:
 
 ## Quarto or R Markdown?
 
+<img src="https://www.njtierney.com/post/2022/04/11/rmd-to-qmd/imgs/quarto-all.jpeg" width=640>
+
 R Markdown documents are also compatible with Python, along with bash, Julia, C, and SQL. However, unlike R Markdown, which uses R and `knitr` to render your document, Quarto does not require R. Quarto utilizes separate pluggable language "engines" for computations, making cross-language functionality easier to support.
 
 Despite its compatibility, R Markdown is primarily designed for R users. In contrast, Quarto does not prioritize R. Developed by the same core team as R Markdown, Quarto will receive equivalent support and extensions.
